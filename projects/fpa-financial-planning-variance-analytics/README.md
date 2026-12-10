@@ -182,6 +182,15 @@ The synthetic company data does not represent any real organization.
 
 ---
 
+## Limitations and Responsible Use
+
+- All company-level financial data are synthetic and created for demonstration. Results illustrate analytical techniques rather than the performance of any real firm.
+- Scenario and forecast outputs depend on the assumptions built into the models; they are decision-support illustrations, not predictions of future results.
+- Reconciliation logic and exception prioritization are simplified for the portfolio project and would require organization-specific rules, controls, and audit processes in practice.
+- Public FRED indicators provide context only and do not drive the company-level numbers.
+
+---
+
 ## Tools and Technologies
 
 - Python

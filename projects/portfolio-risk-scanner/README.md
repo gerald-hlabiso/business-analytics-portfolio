@@ -53,6 +53,10 @@ The Power BI model uses three principal tables:
 
 A dedicated Date Table supports time-based filtering and monthly trend analysis.
 
+### Data Source
+
+Market and security-level data (prices, volumes, returns, and the VIX) were obtained from publicly available sources commonly used for this type of analysis (e.g., Yahoo Finance or equivalent free market-data providers). The dataset is processed for research and demonstration purposes. Large raw market files are not redistributed in this repository; the scored tables and model outputs supporting the dashboard are included or documented.
+
 ## Analytical Approach
 
 ### 1. Time-based data separation

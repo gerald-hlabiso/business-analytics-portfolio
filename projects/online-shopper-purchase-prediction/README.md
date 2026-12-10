@@ -57,6 +57,18 @@ The completed solution demonstrates a full analytics workflow: defining a busine
 - Prediction-outcome visualization
 - Chronological month sorting through a dedicated month table
 
+## Data Source
+
+This project uses the publicly available **Online Shoppers Purchasing Intention Dataset** (UCI Machine Learning Repository / Sakar et al.). It contains real anonymized session-level data from an e-commerce site. The dataset is used here for educational and demonstration purposes; results should not be interpreted as recommendations for any specific live website.
+
+## Limitations and Responsible Use
+
+- Session behavior is observational; models identify associations, not causal effects of website changes.
+- Class imbalance and the specific feature set constrain predictive performance. High recall often comes with more false positives.
+- Results are specific to the time period and site represented in the public dataset and may not generalize to other e-commerce environments or current conditions.
+- The dashboard and models are decision-support tools. Any real deployment would require site-specific data, A/B testing of interventions, privacy review, and ongoing monitoring.
+- Predictions should not be used to make automated individual-level decisions without human review and fairness considerations.
+
 ## Tools and Technologies
 
 - Python
