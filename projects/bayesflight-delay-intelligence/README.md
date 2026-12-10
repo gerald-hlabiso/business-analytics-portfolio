@@ -384,7 +384,7 @@ bayesflight-delay-intelligence/
 │   ├── modeling scripts
 │   ├── model-evaluation scripts
 │   └── Power BI export scripts
-├── output/
+├── outputs/
 │   ├── model-performance tables
 │   ├── model-coefficient tables
 │   ├── scenario tables
@@ -392,6 +392,19 @@ bayesflight-delay-intelligence/
 └── powerbi/
     └── BayesFlight dashboard file
 ```
+
+## Repository Notes
+
+The analytical workflow is documented in the `R/` and `outputs/` directories. Earlier exploratory scripts in `R/` (e.g., individual beta-binomial or airport models) are placeholders or intermediate steps. The primary production scripts that generate the models, tables, diagnostics, and Power BI export files live in `outputs/` (notably scripts 21–25). Saved model objects are in `models/`, and summarized tables ready for the dashboard are in `outputs/tables/`.
+
+Flight on-time performance data originates from the U.S. Bureau of Transportation Statistics (BTS) Reporting Carrier On-Time Performance database (public domain). Weather data was joined from public NOAA sources. Large raw files are not redistributed in this repository; the processed tables and model objects included here support the dashboard and analysis.
+
+## Limitations and Responsible Use
+
+- Results reflect historical patterns in the analyzed period and do not guarantee future performance under different operational or weather regimes.
+- Bayesian updates and recommended actions are decision-support tools; final operational decisions should incorporate current real-time information and domain judgment.
+- Model uncertainty is communicated via credible intervals; single-point predictions should not be treated as certain.
+- The dashboard is a static demonstration based on processed data and does not currently include live data feeds.
 
 ## Future Improvements
 
